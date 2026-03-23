@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") no-repeat center/cover;
+}
+
+/* 🌈 NAVBAR */
+.glass-navbar {
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+}
+
+/* 🧊 PANEL */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255,255,255,0.3);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+/* INPUTS */
+.glass-input {
+  background: rgba(255,255,255,0.3);
+  border: none;
+  color: white;
+}
+
+.glass-input::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+/* 🎯 BOTÓN LLAMATIVO */
+.btn-gradient {
+  background: linear-gradient(45deg, #00c6ff, #0072ff, #6a11cb);
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.btn-gradient:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0,123,255,0.6);
+}
+
+/* 🎨 CANVAS */
+.glass-canvas {
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.4);
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+}
+
+/* 🔻 FOOTER */
+.glass-footer {
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+  color: white;
+}
